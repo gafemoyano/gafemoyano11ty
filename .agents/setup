@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+# Prepares an Amp orb: installs the Node version pinned in .node-version
+# (the one Netlify builds with) and the npm dependencies from package-lock.json.
+set -euo pipefail
+
+repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$repo_root"
+
+step() {
+  local label="$1"
+  shift
+  local start=$SECONDS
+  echo "==> $label"
+  "$@"
+  echo "<== $label ($((SECONDS - start))s)"
+}
+
+mise_bin="$HOME/.local/bin/mise"
+shims="$HOME/.local/share/mise/shims"
+node_version="$(tr -d '[:space:]' < .node-version)"
+
+install_mise() {
+  if [[ ! -x "$mise_bin" ]]; then
+    curl -fsSL https://mise.run | sh
+  fi
+}
+
+install_node() {
+  # Global default so `node` resolves to the pinned version in every directory.
+  "$mise_bin" use --global --yes "node@$node_version"
+}
+
+persist_path() {
+  local marker="# gafemoyano11ty: mise Node shims"
+  local file
+  for file in "$HOME/.bash_profile" "$HOME/.bashrc"; do
+    if ! grep -Fqx "$marker" "$file" 2>/dev/null; then
+      printf '\n%s\nexport PATH="%s:$PATH"\n' "$marker" "$shims" >> "$file"
+    fi
+  done
+}
+
+step "Install mise" install_mise
+step "Install Node $node_version" install_node
+step "Persist Node on PATH" persist_path
+export PATH="$shims:$PATH"
+step "Install npm dependencies" npm ci --no-audit --no-fund --loglevel=error
