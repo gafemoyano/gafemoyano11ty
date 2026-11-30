@@ -1,0 +1,67 @@
+---
+locale: "en"
+dir: "ltr"
+permalink: /en/condr/privacy/
+title: "Condr privacy policy"
+description: "How the Condr audiobook app handles your information."
+---
+
+{% extends "layouts/base.njk" %}
+{% block title %}Condr privacy policy{% endblock %}
+{% block content %}
+  <div class="w-full max-w-3xl px-4 mx-auto mt-12 mb-16 sm:px-6 lg:px-8">
+    <h1 class="text-4xl font-bold leading-none">Condr privacy policy</h1>
+    <p class="mt-4 text-sm text-gray-600 font-sans">Last updated: November 30, 2026</p>
+
+    <div class="mt-8 space-y-4 text-base leading-7 text-gray-700 font-sans">
+      <p>
+        Condr is a private, invite-only audiobook app run by Felipe Moyano for family and friends.
+        This policy explains what the app stores and why. Condr does not sell your information,
+        show ads, or use third-party analytics or tracking.
+      </p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">What Condr stores</h2>
+      <ul class="pl-6 space-y-2 list-disc">
+        <li><strong>Account:</strong> your email address, display name and a securely hashed password, plus when the account was created and last signed in.</li>
+        <li><strong>Sign-in sessions:</strong> a hashed session token, a device name and when the session was used, so you stay signed in and can be signed out.</li>
+        <li><strong>Listening data:</strong> the books in your library, your playback position, speed, finished status and bookmarks, so you can resume on any device.</li>
+        <li><strong>Group reads:</strong> groups you join, how far you have listened (shared with group members only if you allow it), and the notes and reactions you post.</li>
+        <li><strong>Invites:</strong> invites you create, including the name you give the invitee, and which invite was used to join.</li>
+        <li><strong>Security:</strong> your IP address is used briefly to limit repeated sign-in attempts and is discarded when that limit expires.</li>
+      </ul>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">On your device</h2>
+      <p>
+        The app keeps a local copy of your library, progress and downloaded audiobooks on your device,
+        and stores its sign-in token in the system's secure storage. Notifications for group reads are
+        created on your device; Condr does not use a push-notification service. If you allow motion access,
+        the accelerometer is used only on the device to detect a shake that restarts the sleep timer; motion
+        data is never stored or sent.
+      </p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">How it is used and shared</h2>
+      <p>
+        Information is used only to run the app: signing you in, syncing your progress and providing group reads.
+        Other members of a group read can see your display name, your notes and, if you allow it, your listening progress
+        in that group. Data is hosted on Cloudflare's infrastructure, which processes it on Condr's behalf. It is not shared
+        with anyone else unless required by law.
+      </p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Retention and deletion</h2>
+      <p>
+        Your data is kept while your account exists. To get a copy of your data or have your account and its data deleted,
+        email <a class="font-semibold text-lime-800 underline" href="mailto:felipe@gafemoyano.com">felipe@gafemoyano.com</a>.
+        Deleting the app removes its local data from your device.
+      </p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Children</h2>
+      <p>Condr is not directed at children under 13 and does not knowingly collect their information.</p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Changes and contact</h2>
+      <p>
+        If this policy changes, the date above will be updated. Questions:
+        <a class="font-semibold text-lime-800 underline" href="mailto:felipe@gafemoyano.com">felipe@gafemoyano.com</a>.
+      </p>
+    </div>
+  </div>
+{% endblock %}

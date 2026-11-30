@@ -1,0 +1,43 @@
+---
+locale: "en"
+dir: "ltr"
+permalink: /en/condr/
+title: "Condr — a private audiobook player"
+description: "Condr is a private audiobook player for a small circle of family and friends."
+---
+
+{% extends "layouts/base.njk" %}
+{% block title %}Condr — a private audiobook player{% endblock %}
+{% block content %}
+  <div class="w-full max-w-3xl px-4 mx-auto mt-12 mb-16 sm:px-6 lg:px-8">
+    <h1 class="text-4xl font-bold leading-none">Condr</h1>
+    <p class="mt-4 text-lg text-gray-700 font-sans">
+      A private audiobook player for a small circle of family and friends.
+    </p>
+
+    <div class="mt-8 space-y-4 text-base leading-7 text-gray-700 font-sans">
+      <p>
+        Condr is invite-only. Sign in with the account you were invited with to stream or
+        download your shared audiobooks and pick up exactly where you left off, on any device.
+      </p>
+      <ul class="pl-6 space-y-2 list-disc">
+        <li>Background playback with lock-screen, headphone and car controls.</li>
+        <li>Chapters, adjustable speed and bookmarks.</li>
+        <li>Sleep timers that count only actual listening time, or stop at the end of a chapter.</li>
+        <li>Downloads for offline listening.</li>
+        <li>Group reads: listen to the same book at your own pace and leave notes that stay hidden until each listener has heard that moment.</li>
+      </ul>
+      <p>
+        There are no ads, no tracking and no public social features.
+      </p>
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Support</h2>
+      <p>
+        Questions or problems? Email
+        <a class="font-semibold text-lime-800 underline" href="mailto:felipe@gafemoyano.com">felipe@gafemoyano.com</a>.
+      </p>
+      <p>
+        <a class="font-semibold text-lime-800 underline" href="/en/condr/privacy/">Privacy policy</a>
+      </p>
+    </div>
+  </div>
+{% endblock %}

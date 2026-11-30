@@ -1,0 +1,68 @@
+---
+locale: "es"
+dir: "ltr"
+permalink: /es/condr/privacy/
+title: "Política de privacidad de Condr"
+description: "Cómo la aplicación de audiolibros Condr maneja tu información."
+---
+
+{% extends "layouts/base.njk" %}
+{% block title %}Política de privacidad de Condr{% endblock %}
+{% block content %}
+  <div class="w-full max-w-3xl px-4 mx-auto mt-12 mb-16 sm:px-6 lg:px-8">
+    <h1 class="text-4xl font-bold leading-none">Política de privacidad de Condr</h1>
+    <p class="mt-4 text-sm text-gray-600 font-sans">Última actualización: 30 de noviembre de 2026</p>
+
+    <div class="mt-8 space-y-4 text-base leading-7 text-gray-700 font-sans">
+      <p>
+        Condr es una aplicación privada de audiolibros, solo por invitación, administrada por Felipe Moyano
+        para familia y amigos. Esta política explica qué guarda la aplicación y por qué. Condr no vende tu
+        información, no muestra anuncios y no usa analítica ni rastreo de terceros.
+      </p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Qué guarda Condr</h2>
+      <ul class="pl-6 space-y-2 list-disc">
+        <li><strong>Cuenta:</strong> tu correo electrónico, nombre visible y una contraseña cifrada de forma segura (hash), además de cuándo se creó la cuenta y cuándo iniciaste sesión por última vez.</li>
+        <li><strong>Sesiones:</strong> un token de sesión cifrado (hash), el nombre del dispositivo y cuándo se usó la sesión, para mantenerte conectado y poder cerrar la sesión.</li>
+        <li><strong>Datos de escucha:</strong> los libros de tu biblioteca, tu posición de reproducción, velocidad, estado de terminado y marcadores, para que puedas continuar en cualquier dispositivo.</li>
+        <li><strong>Lecturas en grupo:</strong> los grupos a los que te unes, cuánto has escuchado (visible para los miembros del grupo solo si lo permites) y las notas y reacciones que publicas.</li>
+        <li><strong>Invitaciones:</strong> las invitaciones que creas, incluido el nombre que le das a la persona invitada, y qué invitación se usó para unirse.</li>
+        <li><strong>Seguridad:</strong> tu dirección IP se usa brevemente para limitar intentos repetidos de inicio de sesión y se descarta cuando ese límite vence.</li>
+      </ul>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">En tu dispositivo</h2>
+      <p>
+        La aplicación guarda en tu dispositivo una copia local de tu biblioteca, tu progreso y los audiolibros
+        descargados, y almacena su token de sesión en el almacenamiento seguro del sistema. Las notificaciones
+        de las lecturas en grupo se generan en tu dispositivo; Condr no usa un servicio de notificaciones push.
+        Si permites el acceso al movimiento, el acelerómetro se usa solo en el dispositivo para detectar una
+        sacudida que reinicia el temporizador para dormir; los datos de movimiento nunca se guardan ni se envían.
+      </p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Cómo se usa y se comparte</h2>
+      <p>
+        La información se usa solo para que la aplicación funcione: iniciar sesión, sincronizar tu progreso y
+        ofrecer las lecturas en grupo. Los demás miembros de una lectura en grupo pueden ver tu nombre visible,
+        tus notas y, si lo permites, tu progreso de escucha en ese grupo. Los datos se alojan en la infraestructura
+        de Cloudflare, que los procesa en nombre de Condr. No se comparten con nadie más, salvo que la ley lo exija.
+      </p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Conservación y eliminación</h2>
+      <p>
+        Tus datos se conservan mientras exista tu cuenta. Para obtener una copia de tus datos o pedir que se
+        elimine tu cuenta y sus datos, escribe a
+        <a class="font-semibold text-lime-800 underline" href="mailto:felipe@gafemoyano.com">felipe@gafemoyano.com</a>.
+        Al eliminar la aplicación se borran sus datos locales de tu dispositivo.
+      </p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Menores de edad</h2>
+      <p>Condr no está dirigida a menores de 13 años y no recopila su información a sabiendas.</p>
+
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Cambios y contacto</h2>
+      <p>
+        Si esta política cambia, se actualizará la fecha de arriba. Preguntas:
+        <a class="font-semibold text-lime-800 underline" href="mailto:felipe@gafemoyano.com">felipe@gafemoyano.com</a>.
+      </p>
+    </div>
+  </div>
+{% endblock %}

@@ -1,0 +1,44 @@
+---
+locale: "es"
+dir: "ltr"
+permalink: /es/condr/
+title: "Condr — un reproductor privado de audiolibros"
+description: "Condr es un reproductor privado de audiolibros para un pequeño círculo de familia y amigos."
+---
+
+{% extends "layouts/base.njk" %}
+{% block title %}Condr — un reproductor privado de audiolibros{% endblock %}
+{% block content %}
+  <div class="w-full max-w-3xl px-4 mx-auto mt-12 mb-16 sm:px-6 lg:px-8">
+    <h1 class="text-4xl font-bold leading-none">Condr</h1>
+    <p class="mt-4 text-lg text-gray-700 font-sans">
+      Un reproductor privado de audiolibros para un pequeño círculo de familia y amigos.
+    </p>
+
+    <div class="mt-8 space-y-4 text-base leading-7 text-gray-700 font-sans">
+      <p>
+        Condr funciona solo por invitación. Inicia sesión con la cuenta con la que te invitaron para
+        escuchar en streaming o descargar tus audiolibros compartidos y continuar justo donde los dejaste,
+        en cualquier dispositivo.
+      </p>
+      <ul class="pl-6 space-y-2 list-disc">
+        <li>Reproducción en segundo plano con controles en la pantalla bloqueada, los audífonos y el carro.</li>
+        <li>Capítulos, velocidad ajustable y marcadores.</li>
+        <li>Temporizadores para dormir que cuentan solo el tiempo real de escucha, o que se detienen al final de un capítulo.</li>
+        <li>Descargas para escuchar sin conexión.</li>
+        <li>Lecturas en grupo: escuchen el mismo libro, cada quien a su ritmo, y dejen notas que permanecen ocultas hasta que cada persona haya escuchado ese momento.</li>
+      </ul>
+      <p>
+        No hay anuncios, ni rastreo, ni funciones sociales públicas.
+      </p>
+      <h2 class="pt-4 text-2xl font-bold text-gray-800">Soporte</h2>
+      <p>
+        ¿Preguntas o problemas? Escribe a
+        <a class="font-semibold text-lime-800 underline" href="mailto:felipe@gafemoyano.com">felipe@gafemoyano.com</a>.
+      </p>
+      <p>
+        <a class="font-semibold text-lime-800 underline" href="/es/condr/privacy/">Política de privacidad</a>
+      </p>
+    </div>
+  </div>
+{% endblock %}
